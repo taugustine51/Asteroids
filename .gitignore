@@ -12,3 +12,4 @@ wheels/
 
 # game state ignore
 game_state.jsonl
+game_events.jsonl
